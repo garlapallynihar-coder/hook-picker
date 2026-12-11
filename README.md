@@ -57,3 +57,7 @@ It won't invent results or numbers. If a hook needs a fact you haven't given, it
 The hook frameworks come from [Kallaway](https://www.instagram.com/kallawaymarketing/)'s public videos and posts, summarised in original wording with original examples. This is an unofficial project, not affiliated with or endorsed by Kallaway.
 
 The skill mentions two separate skills, `hook-writer` and `short-form-video-script`. They are optional and not included here.
+
+## License
+
+MIT, see `LICENSE`.
